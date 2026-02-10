@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>事務所紹介 | ENDO不動産事務所</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* ヘッダー */
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        .header h1 {
+            font-size: 42px;
+            color: #ffffff;
+            margin-bottom: 12px;
+            font-weight: 900;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            letter-spacing: 2px;
+        }
+
+        .header p {
+            color: #f3f4f6;
+            font-size: 18px;
+            font-weight: 500;
+        }
+
+        /* あいさつカード（メイン） */
+        .greeting-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 44px 48px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            border-left: 6px solid #3498db;
+            margin-bottom: 32px;
+            animation: fadeInUp 0.8s ease-out;
+            animation-fill-mode: both;
+            animation-delay: 0.1s;
+        }
+
+        .greeting-card h2 {
+            font-size: 24px;
+            color: #2c3e50;
+            margin-bottom: 28px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 700;
+            padding-bottom: 16px;
+            border-bottom: 3px solid #3498db;
+        }
+
+        .greeting-card h2 .icon {
+            font-size: 28px;
+        }
+
+        .greeting-text {
+            font-size: 16px;
+            color: #34495e;
+            line-height: 2.0;
+        }
+
+        .greeting-text p {
+            margin-bottom: 18px;
+        }
+
+        .greeting-text p:last-child {
+            margin-bottom: 0;
+        }
+
+        .sign {
+            text-align: right;
+            margin-top: 32px;
+            padding-top: 24px;
+            border-top: 1px solid #e0e0e0;
+            color: #2c3e50;
+            font-size: 16px;
+            font-weight: 700;
+            line-height: 2.0;
+        }
+
+        /* 特徴グリッド */
+        .features {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            border-left: 6px solid #3498db;
+            margin-bottom: 32px;
+            animation: fadeInUp 0.8s ease-out;
+            animation-fill-mode: both;
+            animation-delay: 0.3s;
+        }
+
+        .features h2 {
+            font-size: 24px;
+            color: #2c3e50;
+            margin-bottom: 28px;
+            font-weight: 700;
+            text-align: center;
+            padding-bottom: 16px;
+            border-bottom: 3px solid #3498db;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #e8f4f8 0%, #d4e9f7 100%);
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border: 2px solid #3498db;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(52, 152, 219, 0.3);
+        }
+
+        .feature-card h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 18px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .feature-card h3 .icon {
+            font-size: 24px;
+        }
+
+        .feature-card p {
+            font-size: 14px;
+            color: #34495e;
+            line-height: 1.7;
+        }
+
+        /* 業務内容 */
+        .services {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            border-left: 6px solid #2980b9;
+            margin-bottom: 32px;
+            animation: fadeInUp 0.8s ease-out;
+            animation-fill-mode: both;
+            animation-delay: 0.4s;
+        }
+
+        .services h2 {
+            font-size: 24px;
+            color: #2c3e50;
+            margin-bottom: 28px;
+            font-weight: 700;
+            text-align: center;
+            padding-bottom: 16px;
+            border-bottom: 3px solid #2980b9;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .service-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 16px;
+            padding: 28px 24px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .service-card:nth-child(1) { border-color: #3498db; }
+        .service-card:nth-child(2) { border-color: #2980b9; }
+        .service-card:nth-child(3) { border-color: #27ae60; }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(52, 152, 219, 0.25);
+        }
+
+        .service-icon {
+            font-size: 40px;
+            margin-bottom: 14px;
+            display: block;
+        }
+
+        .service-card h3 {
+            font-size: 17px;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+
+        .service-card p {
+            font-size: 13px;
+            color: #6b7280;
+            line-height: 1.75;
+        }
+
+        .service-badge {
+            display: inline-block;
+            margin-top: 14px;
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .service-card:nth-child(1) .service-badge {
+            background: #e3f2fd;
+            color: #1976d2;
+        }
+        .service-card:nth-child(2) .service-badge {
+            background: #e8f4f8;
+            color: #2980b9;
+        }
+        .service-card:nth-child(3) .service-badge {
+            background: #e8f5e9;
+            color: #27ae60;
+        }
+
+        @media (max-width: 768px) {
+            .services-grid { grid-template-columns: 1fr; }
+        }
+
+        /* 事務所情報 */
+        .info-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 36px 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            border-left: 6px solid #e74c3c;
+            margin-bottom: 32px;
+            animation: fadeInUp 0.8s ease-out;
+            animation-fill-mode: both;
+            animation-delay: 0.5s;
+        }
+
+        .info-card h2 {
+            font-size: 24px;
+            color: #2c3e50;
+            margin-bottom: 24px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 700;
+            padding-bottom: 16px;
+            border-bottom: 3px solid #e74c3c;
+        }
+
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .info-table tr {
+            border-bottom: 1px solid #e8ecef;
+        }
+
+        .info-table tr:last-child {
+            border-bottom: none;
+        }
+
+        .info-table th {
+            width: 140px;
+            padding: 14px 16px;
+            text-align: left;
+            font-size: 14px;
+            font-weight: 700;
+            color: #3498db;
+            vertical-align: top;
+        }
+
+        .info-table td {
+            padding: 14px 16px;
+            font-size: 15px;
+            color: #34495e;
+            line-height: 1.7;
+        }
+
+        /* フッター */
+        .footer {
+            text-align: center;
+            font-size: 14px;
+            color: #f3f4f6;
+            padding: 20px 0;
+            animation: fadeIn 1s ease-out;
+        }
+
+        /* アニメーション */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to   { opacity: 1; }
+        }
+
+        /* レスポンシブ */
+        @media (max-width: 768px) {
+            body { padding: 20px 12px; }
+
+            .header h1 { font-size: 28px; }
+            .header p  { font-size: 15px; }
+
+            .greeting-card,
+            .features,
+            .info-card { padding: 28px 24px; }
+
+            .features-grid { grid-template-columns: 1fr; }
+
+            .info-table th { width: 110px; font-size: 13px; }
+            .info-table td { font-size: 14px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- ページタイトル -->
+        <div class="header">
+            <h1>事務所紹介</h1>
+            <p>ＥＮＤＯ不動産事務所</p>
+        </div>
+
+        <!-- あいさつ文 -->
+        <div class="greeting-card">
+            <h2><span class="icon">🏢</span>ご挨拶</h2>
+            <div class="greeting-text">
+                <p>
+                    このたびは、ENDO不動産事務所のホームページをご覧いただき、誠にありがとうございます。
+                </p>
+                <p>
+                    当事務所は、マンション管理士・宅地建物取引士として、「マンション総合コンサルタント業務」「不動産コンサルタント業務」「暮らしの相談支援業務」の3つを柱に、住まいと生活に関わる幅広いご相談に対応しております。
+                  新たな課題への対応まで、皆様のマンション管理を総合的にサポートいたします。
+                
+                                       
+                </p>
+                <p>
+                    「どこに相談したらよいかわからない」という方も、
+                    相談は無料でお受けしておりますので、小さなことでもお気軽にご相談ください。
+                </p>
+            </div>
+            <div class="sign">
+                ENDO不動産事務所　　遠藤 恭一郎<br>
+                <br>
+                
+            </div>
+        </div>
+
+        <!-- 特徴 -->
+        <div class="features">
+            <h2>当事務所の特徴</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3><span class="icon">📋</span>マンション管理・不動産取引専門</h3>
+                    <p>管理組合運営・大規模修繕・管理会社評価など、マンション管理全般から売買仲介を専門家がサポートします。</p>
+                </div>
+                <div class="feature-card">
+                    <h3><span class="icon">💰</span>コスト削減支援</h3>
+                    <p>管理費・修繕積立金の適正化を総合的に診断し、財政健全化のご提案をいたします。</p>
+                </div>
+                <div class="feature-card">
+                    <h3><span class="icon">💻</span>DX・デジタル化対応</h3>
+                    <p>オンライン総会・理事会、自主管理アプリなど、時代に合った管理運営のデジタル化を支援します。</p>
+                </div>
+                <div class="feature-card">
+                    <h3><span class="icon">🤝</span>初回相談無料</h3>
+                    <p>不動産・生活に関するお悩みは何でもご相談ください。まずはお気軽にお問い合わせください。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 業務内容 -->
+        <div class="services">
+            <h2>業務内容</h2>
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <span class="service-icon">🏢</span>
+                    <h3>マンション総合<br>コンサルタント業務</h3>
+                    <p>管理組合の運営支援・大規模修繕・管理費削減・管理会社評価・管理計画認定取得など、マンション管理に関わるあらゆる課題を総合的にサポートします。</p>
+                   <span class="service-badge">マンション管理士・管理業務主任者対応</span>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-icon">🏠</span>
+                    <h3>不動産<br>コンサルタント業務</h3>
+                    <p>不動産の売買・賃貸・相続・空き家活用・リフォームなど、不動産に関する幅広いご相談に対応します。お客様の利益を最優先に中立的な立場でアドバイスいたします。</p>
+                    <span class="service-badge">マンション管理士・宅地建物取引士対応</span>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-icon">🤝</span>
+                    <h3>暮らしの<br>相談支援業務</h3>
+                    <p>住まいや生活に関するお悩み全般をお受けします。近隣トラブル・住み替え・高齢者住宅・終活相談など、専門家として安心できる生活をサポートします。</p>
+                    <span class="service-badge">管理栄養士他、生活関連有資格者対応／相談無料</span>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- 事務所情報 -->
+        <div class="info-card">
+            <h2><span class="icon">📍</span>事務所概要</h2>
+            <table class="info-table">
+                <tr>
+                    <th>事務所名</th>
+                    <td>ENDO不動産事務所</td>
+                </tr>
+                <tr>
+                    <th>代表者</th>
+                    <td>遠藤　恭一郎</td>
+                </tr>
+                <tr>
+                    <th>業務内容</th>
+                    <td>マンション総合コンサルタント業務／不動産コンサルタント業務／暮らしの相談支援業務</td>
+                </tr>
+                <tr>
+                    <th>資格</th>
+                    <td>宅地建物取引士・マンション管理士／管理業務主任者</td>
+                </tr>
+                <tr>
+                    <th>所在地</th>
+                    <td>〒064-0914　札幌市中央区南14条西6丁目5番16号</td>
+                </tr>
+                <tr>
+                    <th>TEL</th>
+                    <td>011-600-1390　※初回は必ず「お問い合わせフォーム」をご利用ください。</td>
+                </tr>
+                <tr>
+                    <th>営業時間</th>
+                    <td>平日 8:30 〜 17:15（土日祝、深夜・早朝対応希望の場合、事前にご相談ください）</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 ＥＮＤＯ不動産事務所 All Rights Reserved.</p>
+        </div>
+
+    </div>
+</body>
+</html>
+    
+  </body>
+  
+</html>
